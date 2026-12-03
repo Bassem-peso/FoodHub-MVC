@@ -1,1 +1,1 @@
-# FoodHub-MVC
+# FoodHub
